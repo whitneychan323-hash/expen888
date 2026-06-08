@@ -1,0 +1,18 @@
+{
+  "name": "記賬手機",
+  "short_name": "記賬",
+  "description": "輕鬆記錄日常支出，以港幣（HK$）結算",
+  "theme_color": "#3880ff",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": ".",
+  "start_url": ".",
+  "icons": [
+    {
+      "src": "appicon.png",
+      "type": "image/png",
+      "sizes": "500x500"
+    }
+  ]
+}
